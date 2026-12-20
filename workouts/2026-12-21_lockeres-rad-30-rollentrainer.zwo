@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workout_file>
+  <author>health-coach</author>
+  <name>Lockeres Rad · 30′ Rollentrainer Z1 (Puls ≤117), nur bei Symptomfreiheit, sonst Ruhe</name>
+  <description>5′ ein, 20′ @50 %, 5′ aus</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.75"/>
+    <SteadyState Duration="1200" Power="0.50"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.40"/>
+  </workout>
+</workout_file>
