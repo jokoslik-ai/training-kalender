@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workout_file>
   <author>health-coach</author>
-  <name>Rad Z2 · 45′ Rollentrainer (117–136 bpm), nur bei guter Tagesform</name>
-  <description>5′ ein, 35′ @60 %, 5′ aus</description>
+  <name>Rad locker · 30′ Rollentrainer Z1–Z2 (≤130 bpm), nur wenn Ruhepuls &lt;62, Magen ok und Beine leicht; sonst Spaziergang</name>
+  <description>5′ ein, 20′ @55 %, 5′ aus</description>
   <sportType>bike</sportType>
   <tags/>
   <workout>
     <Warmup Duration="300" PowerLow="0.45" PowerHigh="0.75"/>
-    <SteadyState Duration="2100" Power="0.60"/>
+    <SteadyState Duration="1200" Power="0.55"/>
     <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.40"/>
   </workout>
 </workout_file>
